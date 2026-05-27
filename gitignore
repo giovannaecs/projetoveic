@@ -1,0 +1,48 @@
+# ══════════════════════════════════════════════════════════════
+# .gitignore — Arquivos a ignorar no Git
+# ══════════════════════════════════════════════════════════════
+
+# ── Python ────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+
+# ── Ambientes virtuais ─────────────────────────────────────────
+venv/
+env/
+.env/
+.venv/
+ENV/
+
+# ── Outputs e logs ─────────────────────────────────────────────
+output/
+*.csv
+*.json
+!package.json
+
+# ── Modelos do EasyOCR (baixados automaticamente, muito grandes) ─
+# O EasyOCR salva modelos em ~/.EasyOCR/ no sistema do usuário
+# Não precisam ficar no repositório
+
+# ── IDEs e editores ────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ── Jupyter ───────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ── Streamlit cache ───────────────────────────────────────────
+.streamlit/secrets.toml
+
+# ── Imagens de teste (opcional: remova se quiser versionar) ───
+# *.jpg
+# *.jpeg
+# *.png

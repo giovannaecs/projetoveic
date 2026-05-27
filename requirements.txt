@@ -1,0 +1,21 @@
+# ══════════════════════════════════════════════════════════════
+# DEPENDÊNCIAS — LPR Web (Streamlit)
+# ══════════════════════════════════════════════════════════════
+# Instalar tudo:  pip install -r requirements.txt
+# ══════════════════════════════════════════════════════════════
+
+# Interface web
+streamlit>=1.35.0
+
+# Visão computacional
+opencv-python-headless>=4.8.0
+numpy>=1.24.0
+
+# OCR (deep learning)
+easyocr>=1.7.0
+
+# Manipulação de imagens (dependência do EasyOCR e Streamlit)
+Pillow>=10.0.0
+
+# Tabelas e exportação
+pandas>=2.0.0
