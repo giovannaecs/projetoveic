@@ -1,0 +1,27 @@
+# ══════════════════════════════════════════════════════════════
+# CONFIGURAÇÃO DO STREAMLIT
+# Este arquivo configura o servidor e o tema da aplicação
+# Caminho obrigatório: .streamlit/config.toml
+# ══════════════════════════════════════════════════════════════
+
+[server]
+# Tamanho máximo de upload (em MB)
+# EasyOCR processa bem imagens até ~5MB
+maxUploadSize = 10
+
+# Habilita CORS para deploy em cloud
+enableCORS = false
+enableXsrfProtection = false
+
+[theme]
+# Tema escuro combinando com nosso CSS personalizado
+base = "dark"
+backgroundColor = "#0d1117"
+secondaryBackgroundColor = "#161b22"
+textColor = "#e6edf3"
+primaryColor = "#00e676"
+font = "sans serif"
+
+[browser]
+# Desabilita coleta de estatísticas de uso
+gatherUsageStats = false
